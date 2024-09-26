@@ -22,7 +22,7 @@ The features:
 - Based on youtube.js
 - Can handle potoken generation automatically thanks to https://github.com/LuanRT/BgUtils
 - Allow logging into a Google account (youtube oauth2)
-- Proxy support (HTTP and socks) - will need to merge https://github.com/iv-org/invidious/pull/4270 too
+- Proxy support (HTTP and socks) - will need to merge https://github.com/iv-org/invidious/pull/4270 too and ask the user to set its proxy in two places
 
 ## Future goal
 
@@ -34,3 +34,4 @@ It will expose these HTTP routes:
 
 The features:
 - Implement basic features of smart-ipv6-rotator? Or work better with smart-ipv6-rotator (related to https://github.com/iv-org/smart-ipv6-rotator/issues/2)
+  Or implement an IP rotation feature like in https://gist.github.com/unixfox/2a9dbcb23d8f69c4582f7c85a849d5cc
