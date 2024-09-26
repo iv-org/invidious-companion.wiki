@@ -33,5 +33,5 @@ It will expose these HTTP routes:
 - `/videoplayback`: strip out the videoplayback proxy from invidious and allow invidious companion to proxy it instead
 
 The features:
-- Implement basic features of smart-ipv6-rotator? Or work better with smart-ipv6-rotator (related to https://github.com/iv-org/smart-ipv6-rotator/issues/2)
+- Implement basic features of smart-ipv6-rotator? Or work better with smart-ipv6-rotator (related to https://github.com/iv-org/smart-ipv6-rotator/issues/2)  
   Or implement an IP rotation feature like in https://gist.github.com/unixfox/2a9dbcb23d8f69c4582f7c85a849d5cc
