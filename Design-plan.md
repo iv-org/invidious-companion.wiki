@@ -22,7 +22,7 @@ The features:
 - Based on youtube.js
 - Can handle potoken generation automatically thanks to https://github.com/LuanRT/BgUtils
 - Allow logging into a Google account (youtube oauth2)
-- Proxy support (HTTP and socks)
+- Proxy support (HTTP and socks) - will need to merge https://github.com/iv-org/invidious/pull/4270 too
 
 ## Future goal
 
@@ -30,6 +30,7 @@ It will expose these HTTP routes:
 - `/api/v1/videos/`: Single endpoint from Invidious for requesting video stream URLs
 - `/api/manifest/hls_playlist/`: livestream for video.js
 - `/api/manifest/hls_variant/`: livestream for video.js - in another future, [HLS support for Apple devices](https://github.com/iv-org/invidious/pull/4118)
+- `/videoplayback`: strip out the videoplayback proxy from invidious and allow invidious companion to proxy it instead
 
 The features:
 - Implement basic features of smart-ipv6-rotator? Or work better with smart-ipv6-rotator (related to https://github.com/iv-org/smart-ipv6-rotator/issues/2)
