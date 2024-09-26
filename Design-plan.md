@@ -1,4 +1,6 @@
-Invidious companion will work with Invidious. It is designed to offload the work of handling the retrieval of the video streams URLs from YouTube and helping this retrieval (proxy, google account, potoken). That's the only scope it will be designed for, any other features is outside of the scope of this project.
+Invidious companion will work with Invidious.
+
+It is designed to offload the work of handling the retrieval of the video streams URLs from YouTube and helping this retrieval (proxy, google account, potoken). That's the only scope it will be designed for, any other features is outside of the scope of this project.
 
 Invidious companion will be written in https://deno.com in order to create a fast program and being able to compile it into different CPU architectures.
 
