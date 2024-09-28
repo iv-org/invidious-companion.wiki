@@ -10,7 +10,9 @@ The user will have two possibilities of configuring it with Invidious:
 - If the user has enabled `external_port` filled in, he has to configure the HTTP routes inside its reverse proxy
 - If the user does not have `external_port` filled in, invidious will proxy the HTTP requests to the Invidious companion
 
-In the config.yaml, the invidious companion will be configured through a parameter called `invidious_companion:`
+In the config.yaml, the invidious companion will be configured through a parameter called `invidious_companion:`. It will be an URL for on which the application is listening to.
+
+Different domain will be supported.
 
 ## First goal
 
