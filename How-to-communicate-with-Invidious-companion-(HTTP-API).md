@@ -5,6 +5,8 @@
 
 ## Explanation
 
+Invidious companion is not locked to Invidious, you can use it with other clients through HTTP requests.
+
 Invidious companion expose multiple APIs:
 - `/youtubei/v1/player`: Give back the same results from YouTube servers but the videoplayback URLs are decrypted and ready to be used.
 - `/api/manifest/dash/id/`: Same DASH manifest API as Invidious. Get a DASH manifest with videoplayback URLs fully decrypted and ready to be used.
