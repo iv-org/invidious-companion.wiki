@@ -16,7 +16,7 @@ Invidious companion expose multiple APIs:
 
 HTTP method: `POST`
 
-Send your data the same way that you would send to YouTube servers, but only the parameter "videoId" is parsed at the moment. You have no control through this API of what client type you want to use in order to requests video URLs from YouTube servers.
+Send your data the same way that you would send to YouTube servers, but only the parameter "videoId" is parsed at the moment. You have no control through this API of what client type you want to use in order to requests video URLs from YouTube servers (WEB, ANDROID, TV, IOS and more).
 
 Example body:
 ```json
