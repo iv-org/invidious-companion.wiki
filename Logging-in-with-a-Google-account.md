@@ -1,0 +1,16 @@
+# Read the risks
+
+This is forbidden by Google to use a Google account on third party services, so make sure you understand the risk. Your account could get banned. Do not use a personal account that you care about.
+
+# Use case
+
+Logging into a Google account will allow you to load YouTube videos on a blocked IP address.
+
+# Instructions
+If you enable `oauth_enabled` in the local.toml (see https://github.com/iv-org/invidious-companion/blob/master/config/default.toml#L27) for reference.
+
+Then on the start of Invidious companion, you will get a URL for configuring the Google account.
+
+> Go to XXX in your browser and enter code XXXX to authenticate
+
+Once you have done that then you will see a success message "Sign in successful".
