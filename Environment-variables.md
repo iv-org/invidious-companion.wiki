@@ -1,9 +1,17 @@
-- HOST: allow you to bind on a different interface
+- HOST:
+  * Explanation: allow you to bind on a different interface
   * default: 127.0.0.1
-- PORT: allow you to bind on a different port
+- PORT:
+  * Explanation: allow you to bind on a different port
   * default: 8282
-- SERVER_SECRET_KEY: the secret key for Invidious companion, needs to be the same as `invidious_companion_key` from Invidious config
+- SERVER_SECRET_KEY:
+  * Explanation:  
+    The secret key for Invidious companion, needs to be the same as `invidious_companion_key` from Invidious config.  
+    For security reasons, we do not recommend using the same as the HMAC_KEY.
   * example: a key for of a size of 16 characters
-- SERVER_BASE_URL: the base URL where Invidious companion is hosted. Can be the same as Invidious if under the same domain.
+- SERVER_BASE_URL:
+  * Explanation:  
+    The base URL where Invidious companion is hosted.   
+    It is the same as the domain that you are using for Invidious (unless you have installed Invidious companion on a separate subdomain).
   * default: http://localhost:8282
   * example: https://myinvidiousdomain.com
