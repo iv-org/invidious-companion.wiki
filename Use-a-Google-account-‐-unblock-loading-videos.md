@@ -4,7 +4,8 @@ This is forbidden by Google to use a Google account on third party services, so 
 
 # Use case
 
-Logging into a Google account will allow you to load YouTube videos on a blocked IP address.
+- Logging into a Google account will allow you to load YouTube videos on a blocked IP address.
+- Depending on how your Google account has been configured, you will probably be able to load age restricted videos.
 
 # Instructions
 If you enable `oauth_enabled` in the local.toml (see https://github.com/iv-org/invidious-companion/blob/master/config/default.toml#L27) for reference.
