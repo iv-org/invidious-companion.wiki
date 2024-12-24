@@ -16,4 +16,6 @@ This allows you to host Invidious on a beefy server that will take all the reque
    }
    ```
 
-That's it! You can have as many Invidious companions as you want to. The key `invidious_companion` in the invidious config is an array.
+That's it!
+
+You can have as many Invidious companions as you want to. The key `invidious_companion` in the invidious config is an array.
