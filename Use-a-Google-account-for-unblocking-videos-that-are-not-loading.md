@@ -2,6 +2,8 @@
 
 This is forbidden by Google to use a Google account on third party services, so make sure you understand the risk. Your account could get banned. Do not use a personal account that you care about.
 
+Use it as a last resort in case you can't rely on proxies or changing IP address to unblock the loading of the videos.
+
 # Use case
 
 - Logging into a Google account will allow you to load YouTube videos on a blocked IP address.
