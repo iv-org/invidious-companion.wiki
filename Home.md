@@ -1,4 +1,5 @@
 General guides:
+- [Use a Google account](https://github.com/iv-org/invidious-companion/wiki/Use-a-Google-account-%E2%80%90-unblock-loading-videos)
 - [Environment variables](https://github.com/iv-org/invidious-companion/wiki/Environment-variables)
 
 Advanced guides:
