@@ -13,6 +13,6 @@
   * Explanation:  
     The base URL where Invidious companion is hosted.   
     It is the same as the domain that you are using for Invidious (unless you have installed Invidious companion on a separate subdomain).
-    And it is the same as the `public_url` parameter that you did set in Invidious config.yaml file. 
+    And it is the same as the `public_url` parameter that you did set in Invidious config.yaml file.  
   * default: http://localhost:8282
   * examples: https://myinvidiousdomain.com or http://192.168.1.100:8282
