@@ -1,3 +1,7 @@
+# Status: No working
+
+As of right now, this doesn't work yet with Invidous. Please follow the issue https://github.com/iv-org/invidious-companion/issues/37
+
 # Read the risks
 
 This is forbidden by Google to use a Google account on third party services, so make sure you understand the risk. Your account could get banned. Do not use a personal account that you care about.
