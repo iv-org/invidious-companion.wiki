@@ -1,4 +1,4 @@
-# Status: No working
+# Status: Not working
 
 As of right now, this doesn't work yet with Invidous. Please follow the issue https://github.com/iv-org/invidious-companion/issues/37
 
