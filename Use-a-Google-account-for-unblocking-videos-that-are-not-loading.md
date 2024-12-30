@@ -1,6 +1,8 @@
 # Status: Not working
 
-As of right now, this doesn't work yet with Invidous. Please follow the issue https://github.com/iv-org/invidious-companion/issues/37
+As of right now, this doesn't work well with Invidous. Please follow the issue https://github.com/iv-org/invidious-companion/issues/37
+
+And there is an issue where Google detects the usage of logged account and shadow-ban the account.
 
 # Read the risks
 
