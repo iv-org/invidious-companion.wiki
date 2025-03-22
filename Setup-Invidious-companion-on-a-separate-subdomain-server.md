@@ -5,8 +5,8 @@ This allows you to host Invidious on a beefy server that will take all the reque
 1. In invidious config, you will need to configure as such:
    ```
    invidious_companion:
-     - private_url: "https://YOURSEPARATEDOMAIN/"
-       public_url: "https://YOURSEPARATEDOMAIN/"
+     - private_url: "https://YOURSEPARATEDOMAIN"
+       public_url: "https://YOURSEPARATEDOMAIN"
    ```
 2. In invidious companion, you need to change the base url to `https://YOURSEPARATEDOMAIN`
 3. In your reverse proxy, you need to add a new route for `/youtubei/v1/player`. NGINX example:
