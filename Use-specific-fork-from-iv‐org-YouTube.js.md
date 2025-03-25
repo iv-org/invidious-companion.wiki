@@ -13,7 +13,7 @@ This tutorial is for using a specific fork from iv-org/YouTube.js, like using ne
    npm run build:deno
    ```  
    This will create a folder called "deno".
-5. Delete existing deno branch if it exists: `git branch -d deno`.
+5. Delete existing deno branch if it exists: `git branch -D deno`.
 6. Create a new branch: `git switch --orphan deno`
 7. Now create a file called `deno.ts` with this content: https://github.com/LuanRT/YouTube.js/blob/deno/deno.ts
    ```bash
