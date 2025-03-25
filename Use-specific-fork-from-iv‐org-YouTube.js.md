@@ -47,6 +47,11 @@ This tutorial is for using a specific fork from iv-org/YouTube.js, like using ne
         "bgutils": "https://esm.sh/bgutils-js@3.2.0",
         "estree": "https://esm.sh/@types/estree@1.0.6",
    ```
-10. Create a PR for this change and merge it if it's working great.
+10. Update deno.lock using:
+    ```
+    SERVER_SECRET_KEY=yoh3deiSh3Aih1iw deno task dev
+    deno check src/**
+    ```
+11. Create a PR for these changes and merge it if it's working great.
 
 Once the changes are upstreamed to YouTube.js, please revert to YouTube.js repo.
