@@ -25,7 +25,7 @@ This tutorial is for using a specific fork from iv-org/YouTube.js, like using ne
    git commit -m "changes from branch XXX"
    git push -f origin deno
    ```
-9. Go to deno.json in invidious-companion code and change the URLs from `LuanRT/YouTube.js/refs/tags/vXX.X.X-deno` to `iv-org/YouTube.js/refs/heads/deno`
+9. Go to deno.json in invidious-companion code and change the URLs from `LuanRT/YouTube.js/refs/tags/vXX.X.X-deno` to `iv-org/YouTube.js/LATEST_COMMITID_FROM_DENO_BRANCH`
    ```patch
    diff --git a/deno.json b/deno.json
    index 02ea3a2..bb78869 100644
@@ -39,10 +39,10 @@ This tutorial is for using a specific fork from iv-org/YouTube.js, like using ne
    -    "youtubei.js/Utils": "https://raw.githubusercontent.com/LuanRT/YouTube.js/refs/tags/v13.1.0-deno/deno/src/utils/Utils.ts",
    -    "youtubei.js/NavigationEndpoint": "https://raw.githubusercontent.com/LuanRT/YouTube.js/refs/tags/v13.1.0-deno/deno/src/parser/classes/NavigationEndpoint.ts",
    -    "youtubei.js/PlayerCaptionsTracklist": "https://raw.githubusercontent.com/LuanRT/YouTube.js/refs/tags/v13.1.0-deno/deno/src/parser/classes/PlayerCaptionsTracklist.ts",
-   +    "youtubei.js": "https://raw.githubusercontent.com/iv-org/YouTube.js/refs/heads/deno/deno.ts",
-   +    "youtubei.js/Utils": "https://raw.githubusercontent.com/iv-org/YouTube.js/refs/heads/deno/deno/src/utils/Utils.ts",
-   +    "youtubei.js/NavigationEndpoint": "https://raw.githubusercontent.com/iv-org/YouTube.js/refs/heads/deno/deno/src/parser/classes/NavigationEndpoint.ts",
-   +    "youtubei.js/PlayerCaptionsTracklist": "https://raw.githubusercontent.com/iv-org/YouTube.js/refs/heads/deno/deno/src/parser/classes/PlayerCaptionsTracklist.ts",
+   +    "youtubei.js": "https://raw.githubusercontent.com/iv-org/YouTube.js/LATEST_COMMITID_FROM_DENO_BRANCH/deno.ts",
+   +    "youtubei.js/Utils": "https://raw.githubusercontent.com/iv-org/YouTube.js/LATEST_COMMITID_FROM_DENO_BRANCH/deno/src/utils/Utils.ts",
+   +    "youtubei.js/NavigationEndpoint": "https://raw.githubusercontent.com/iv-org/YouTube.js/LATEST_COMMITID_FROM_DENO_BRANCH/deno/src/parser/classes/NavigationEndpoint.ts",
+   +    "youtubei.js/PlayerCaptionsTracklist": "https://raw.githubusercontent.com/iv-org/YouTube.js/LATEST_COMMITID_FROM_DENO_BRANCH/deno/src/parser/classes/PlayerCaptionsTracklist.ts",
         "jsdom": "npm:jsdom@26.0.0",
         "bgutils": "https://esm.sh/bgutils-js@3.2.0",
         "estree": "https://esm.sh/@types/estree@1.0.6",
