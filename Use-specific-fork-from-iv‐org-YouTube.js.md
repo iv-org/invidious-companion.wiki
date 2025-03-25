@@ -5,7 +5,7 @@ This tutorial is for using a specific fork from iv-org/YouTube.js, like using ne
 ##
 
 1. Create a new branch in https://github.com/iv-org/YouTube.js
-2. Update the master branch against the new commits from LuanRT/YouTube.js
+2. Update the master branch against the new commits from LuanRT/YouTube.js (can use the Sync fork button in GitHub)
 3. Do your things, like apply commits from an existing PR at https://github.com/LuanRT/YouTube.js
 4. Once your tests are correct, run these new commands:
    ```bash
