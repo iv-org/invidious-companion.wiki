@@ -16,7 +16,7 @@ Use it as a last resort in case you can't rely on proxies or changing IP address
 - Depending on how your Google account has been configured, you will probably be able to load age restricted videos.
 
 # Instructions
-If you enable `oauth_enabled` in the local.toml (see https://github.com/iv-org/invidious-companion/blob/master/config/default.toml#L27) for reference.
+If you enable `oauth_enabled` in the local.toml (see https://github.com/iv-org/invidious-companion/blob/26cb520e15b8bd3b0ce03233353877a372a9b9ab/config/config.example.toml#L56) for reference.
 
 Then on the start of Invidious companion, you will get a URL for configuring the Google account.
 
