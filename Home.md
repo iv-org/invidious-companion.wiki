@@ -1,11 +1,11 @@
 General guides:
-- [Use a Google account for unblocking videos that are not loading](../Use-a-Google-account-for-unblocking-videos-that-are-not-loading)
-- [Environment variables available to use](../Environment-variables)
+- [Use a Google account for unblocking videos that are not loading](./Use-a-Google-account-for-unblocking-videos-that-are-not-loading)
+- [Environment variables available to use](./Environment-variables)
 
 Advanced guides:
 - [How to communicate with Invidious companion with any client (HTTP API)](../How-to-communicate-with-Invidious-companion-with-any-client-(HTTP-API))
-- [Setup Invidious companion on a separate subdomain/server](../Setup-Invidious-companion-on-a-separate-subdomain-server)
-- [Systemd service](../Systemd-service)
+- [Setup Invidious companion on a separate subdomain/server](./Setup-Invidious-companion-on-a-separate-subdomain-server)
+- [Systemd service](./Systemd-service)
 
 Maintainers guides:
-- [Use specific fork from iv‐org YouTube.js](../Use-specific-fork-from-iv%E2%80%90org-YouTube.js)
+- [Use specific fork from iv‐org YouTube.js](./Use-specific-fork-from-iv%E2%80%90org-YouTube.js)
