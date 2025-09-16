@@ -1,3 +1,9 @@
+### New doc
+
+Documentation is available in the config.toml file: https://github.com/iv-org/invidious-companion/blob/master/config/config.example.toml
+
+### Old doc (won't be updated but kept for archiving)
+
 - HOST:
   * Explanation: allow you to bind on a different interface
   * default: 127.0.0.1
