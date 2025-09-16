@@ -3,7 +3,7 @@ General guides:
 - [Environment variables available to use](./Environment-variables)
 
 Advanced guides:
-- [How to communicate with Invidious companion with any client (HTTP API)](../How-to-communicate-with-Invidious-companion-with-any-client-(HTTP-API))
+- [How to communicate with Invidious companion with any client (HTTP API)](./How-to-communicate-with-Invidious-companion-with-any-client-(HTTP-API))
 - [Setup Invidious companion on a separate subdomain/server](./Setup-Invidious-companion-on-a-separate-subdomain-server)
 - [Systemd service](./Systemd-service)
 
