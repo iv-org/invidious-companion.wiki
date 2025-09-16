@@ -1,18 +1,18 @@
 ## Notes
 
 - `127.0.0.1:8282` is the default couple IP address and port. If you have changed the port, then change 8282 accordingly.
-- some public Invidious instances may restrict you from using the endpoints `/api/manifest/dash/id/` and `/latest_version`. If that's the case, then please respect this decision and do not try to circumvent the protections.
+- some public Invidious instances may restrict you from using the endpoints `/companion/api/manifest/dash/id/` and `/companion/latest_version`. If that's the case, then please respect this decision and do not try to circumvent the protections.
 
 ## Explanation
 
 Invidious companion is not locked to Invidious, you can use it with other clients through HTTP requests.
 
 Invidious companion expose multiple APIs:
-- `/youtubei/v1/player`: Give back the same results from YouTube servers but the videoplayback URLs are decrypted and ready to be used.
-- `/api/manifest/dash/id/`: Same DASH manifest API as Invidious. Get a DASH manifest with videoplayback URLs fully decrypted and ready to be used.
-- `/latest_version`: Same endpoint as Invidious. Get the videoplayback URL fully decrypted and ready to be used.
+- `/companion/youtubei/v1/player`: Give back the same results from YouTube servers but the videoplayback URLs are decrypted and ready to be used.
+- `/companion/api/manifest/dash/id/`: Same DASH manifest API as Invidious. Get a DASH manifest with videoplayback URLs fully decrypted and ready to be used.
+- `/companion/latest_version`: Same endpoint as Invidious. Get the videoplayback URL fully decrypted and ready to be used.
 
-## `/youtubei/v1/player`
+## `/companion/youtubei/v1/player`
 
 HTTP method: `POST`
 
@@ -28,21 +28,21 @@ And you need to authenticate the request using the HTTP header like this: `Autho
 Example with curl:
 ```bash
 curl --request POST \
-  --url 'http://127.0.0.1:8282/youtubei/v1/player' \
+  --url 'http://127.0.0.1:8282/companion/youtubei/v1/player' \
   --header 'Authorization: Bearer YOURSECRETKEY' \
   --header 'Content-Type: application/json' \
   --data '{ "videoId": "jNQXAC9IVRw" }'
 ```
 
-## `/api/manifest/dash/id/`
+## `/companion/api/manifest/dash/id/`
 
 HTTP method: `GET`
 
-Add the video ID after `/api/manifest/dash/id/`. Example `/api/manifest/dash/id/jNQXAC9IVRw`.
+Add the video ID after `/companion/api/manifest/dash/id/`. Example `/companion/api/manifest/dash/id/jNQXAC9IVRw`.
 
 If you want to get videoplayback URLs already proxied for usage in invidious, then add the query string `?local=true`. Example `/api/manifest/dash/id/jNQXAC9IVRw?local=true`
 
-## `/latest_version`
+## `/companion/latest_version`
 
 HTTP method: `GET`
 
@@ -51,4 +51,4 @@ Query strings available:
 - `itag`: the itag requested (required)
 - `local=true`: If you want to get videoplayback already proxied for usage in invidious (optional)
 
-Example: `/latest_version?id=jNQXAC9IVRw&itag=18`
+Example: `/companion/latest_version?id=jNQXAC9IVRw&itag=18`
