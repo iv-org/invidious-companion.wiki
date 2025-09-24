@@ -13,6 +13,10 @@ Good sources to find an old `player_id` that worked well before youtube changed 
 
 Currently, you may be able to find a working old `player_id` searching on projects that also use Youtube.JS or are related to Youtube, as there is no repository or webpage that keeps track of all `player_id` that youtube has rolled out. 
 
+## Hardcode the `player_id`
+
+
+
 ## Additional information
 
 As 2025-09-24, yt-dlp uses https://github.com/yt-dlp/yt-dlp/pull/14398 and they got the old `player_id` `0004de42` because the maintainer **seproDev** made a little program that keeps track of all the `player_id`s that Youtube has rolled out over the time.
