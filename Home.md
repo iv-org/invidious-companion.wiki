@@ -6,6 +6,7 @@ Advanced guides:
 - [How to communicate with Invidious companion with any client (HTTP API)](./How-to-communicate-with-Invidious-companion-with-any-client-(HTTP-API))
 - [Setup Invidious companion on a separate subdomain/server](./Setup-Invidious-companion-on-a-separate-subdomain-server)
 - [Systemd service](./Systemd-service)
+- [Finding a `player_id` to hardcode it into Invidious Companion](./Finding-a-player_id-to-hardcode-it-into-Invidious-Companion)
 
 Maintainers guides:
 - [Use specific fork from iv‐org YouTube.js](./Use-specific-fork-from-iv%E2%80%90org-YouTube.js)
