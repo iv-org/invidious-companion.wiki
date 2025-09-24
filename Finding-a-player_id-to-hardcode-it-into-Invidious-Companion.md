@@ -15,7 +15,19 @@ Currently, you may be able to find a working old `player_id` searching on projec
 
 ## Hardcode the `player_id`
 
+Open [./src/constants.ts](https://github.com/iv-org/invidious-companion/blob/master/src/constants.ts) and set `PLAYER_ID` to a valid, working `player_id`.
 
+Example:
+
+```js
+export const PLAYER_ID = "0004de42";
+```
+
+### Test it
+
+Execute `deno run dev` and wait until Invidious companion is able to get a valid PO Token (You will see `[INFO] Successfully generated PO token` in the logs).
+
+Now try it in your Invidious instance, if videos load and play fine, that `player_id` is *still* valid and can be hardcoded into Invidious companion if necessary. 
 
 ## Additional information
 
