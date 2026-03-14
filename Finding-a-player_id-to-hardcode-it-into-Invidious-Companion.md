@@ -8,10 +8,9 @@ Sometimes, when they change their **signature decipher algorithm**, Invidious co
 
 Good sources to find an old `player_id` that worked well before youtube changed their signature decipher algorithm are:
 
+- From the https://youtube-player-ids.nadeko.net website, which collects all the Youtube player IDs (or most of them) that Youtube has rolled out. You will have to try each player ID and test it yourself to see if a player ID works properly.
 - yt-dlp commits, pull requests and issue tracker: https://github.com/yt-dlp/yt-dlp
 - Youtube.JS pull requests and issue tracker: https://github.com/LuanRT/YouTube.js
-
-Currently, you may be able to find a working old `player_id` searching on projects that also use Youtube.JS or are related to Youtube, as there is no repository or webpage that keeps track of all `player_id` that youtube has rolled out. 
 
 ## Hardcode the `player_id`
 
@@ -23,14 +22,8 @@ Example:
 export const PLAYER_ID = "0004de42";
 ```
 
-### Test it
+## Test it
 
 Execute `deno run dev` and wait until Invidious companion is able to get a valid PO Token (You will see `[INFO] Successfully generated PO token` in the logs).
 
-Now try it in your Invidious instance, if videos load and play fine, that `player_id` is *still* valid and can be hardcoded into Invidious companion if necessary. 
-
-## Additional information
-
-As 2025-09-24, yt-dlp uses https://github.com/yt-dlp/yt-dlp/pull/14398 and they got the old `player_id` `0004de42` because the maintainer **seproDev** made a little program that keeps track of all the `player_id`s that Youtube has rolled out over the time.
-
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/2a6a11ce-8dc6-4144-bfe5-ba9cf733b2d2" />
+Now try it in your Invidious instance, if videos load and play fine, that `player_id` is *still* valid and can be hardcoded into Invidious companion if necessary.
