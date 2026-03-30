@@ -8,7 +8,7 @@ Sometimes, when they change their **signature decipher algorithm**, Invidious co
 
 Good sources to find an old `player_id` that worked well before youtube changed their signature decipher algorithm are:
 
-- From the https://youtube-player-ids.nadeko.net website, which collects all the Youtube player IDs (or most of them) that Youtube has rolled out. You will have to try each player ID and test it yourself to see if a player ID works properly.
+- From the https://youtube-player-ids.nadeko.net website, which collects all the Youtube player IDs (or most of them) that Youtube has rolled out. You will have to try recently rolled out player IDs and test them by yourself to see if a player ID works properly.
 - yt-dlp commits, pull requests and issue tracker: https://github.com/yt-dlp/yt-dlp
 - Youtube.JS, pull requests and issue tracker: https://github.com/LuanRT/YouTube.js
 
